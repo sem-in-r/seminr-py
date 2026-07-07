@@ -1,0 +1,88 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "seminr"
+description = "Python port of the seminr R package: PLS-SEM and covariance-based SEM (CBSEM/CFA)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "GPL-3.0-only"
+license-files = ["LICENSE"]
+authors = [{ name = "Soumya Ray" }]
+keywords = [
+    "pls-sem",
+    "sem",
+    "partial-least-squares",
+    "structural-equation-modeling",
+    "cbsem",
+    "cfa",
+    "factor-analysis",
+    "lavaan",
+    "bootstrap",
+    "statistics",
+    "seminr",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: GNU General Public License v3 (GPLv3)",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Mathematics",
+    "Typing :: Typed",
+]
+dependencies = ["numpy>=1.24", "scipy>=1.10"]
+dynamic = ["version"]
+
+[project.optional-dependencies]
+pandas = ["pandas>=2.0"]
+
+[project.urls]
+Homepage = "https://github.com/sem-in-r/seminr-py"
+Repository = "https://github.com/sem-in-r/seminr-py"
+Issues = "https://github.com/sem-in-r/seminr-py/issues"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.6",
+    "mypy>=1.11",
+    "pandas>=2.0",
+    "pytest-cov>=7.1.0",
+]
+
+[tool.hatch.version]
+path = "src/seminr/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/seminr"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+# Put tests/ on sys.path so the `helpers`/`estimate`/`parity` support packages
+# import identically whether the full suite or a single subdir is collected.
+pythonpath = ["tests"]
+
+[tool.ruff]
+line-length = 100
+src = ["src", "tests"]
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "UP", "B", "SIM", "RUF"]
+
+# python_version 3.12 (not the 3.11 requires-python floor): numpy>=2.5 stubs use
+# PEP 695 `type` statements that mypy only parses under >=3.12. 3.11 runtime
+# compatibility is covered by ruff (target-version py311) + CI's pytest matrix.
+[tool.mypy]
+python_version = "3.12"
+strict = true
+files = ["src"]
+
+[[tool.mypy.overrides]]
+module = ["scipy.*"]
+ignore_missing_imports = true

@@ -1,0 +1,30 @@
+# seminr-py
+
+Python implementation of SEM (Structural Equation Modeling) estimation — PLS-SEM and covariance-based SEM (CBSEM/CFA) — ported from the [seminr](https://github.com/sem-in-r/seminr) R package (sibling repo at `../seminr/`), in the same vein as the completed TypeScript port `../semints/`.
+
+## Project Status
+
+Implementation in progress. The single source of truth is the port plan `.claude/plans/PLAN.port-seminr.md` (referenced from `CLAUDE.local.md`) — read it before making changes, keep it updated at all times. Deferred work and known gaps will be consolidated in `.claude/FUTURE.md` — check it before proposing new scope, and update it when deferring or shipping an item.
+
+## Scope (planned)
+
+Full non-plotting seminr surface: specification DSL (constructs, composite/reflective, higher-order, interactions ×3 methods, associations, lavaan-syntax import), PLS estimation (simplePLS, PLSc, rerun), bootstrapping (+ mediation helpers), the PLS evaluation suite (reliability/validity/effects/descriptives, summaries), PLSpredict, PLS-MGA, and a from-scratch CBSEM/CFA ML+MLR estimator with lavaan parity (fit measures, robust SEs, ten Berge scores). Out of scope: plotting/presentation layer, FIML/missing data for CBSEM. See the plan's Scope section for the authoritative list.
+
+## Reference implementations
+
+- `../seminr/R/` — authoritative R source for behavior (pin: seminr 2.5.0.9000 @ b9410fe). Key files: `estimate_simplePLS.R`, `estimate_pls.R`, `estimate_bootstrap.R`, `specify_constructs.R`, `specify_interactions.R`, `feature_higher_order.R`, `feature_plspredict.R`; for CBSEM: `estimate_cbsem.R`, `lavaan_syntax.R`, `compute_ten_berge.R`.
+- `../semints/src/` — completed TypeScript port; the architecture and algorithm template for this port. Its plans in `../semints/.claude/plans/` carry the full algorithm digests (required reading per phase — see this repo's plan).
+
+Numerical parity with seminr on the bundled `mobi` dataset is the acceptance bar — golden fixtures (copied from semints, R-generated) live in `tests/fixtures/`; tolerances are tiered per the plan.
+
+## Development
+
+- TDD is mandatory: write failing tests before implementation (red → green). See the plan's task ordering.
+- Toolchain: uv exclusively (`uv sync`, `uv run pytest`, `uv run ruff check .`, `uv run mypy src`). Python ≥ 3.11, src layout, hatchling backend, `py.typed`. Runtime deps are NumPy + SciPy only; pandas is an optional extra (duck-typed input).
+- All R-convention numerics (ddof, quantile type, named matrices) go through `src/seminr/math/` — never call `np.std`/`np.cov` etc. directly elsewhere.
+- Keep the public API named exactly like seminr's R API (`constructs()`, `composite()`, `estimate_pls()`, `bootstrap_model()`, …) — R's snake_case is already idiomatic Python.
+
+## Conventions
+
+- Plans live in `.claude/plans/` (gitignored, synced across machines via Sideways).
+- No AI coauthor references in commits, PRs, or issues.

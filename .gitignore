@@ -1,0 +1,33 @@
+# AI tooling
+CLAUDE.local.md
+.claude/*
+!.claude/CLAUDE.md
+!.claude/FUTURE.md
+!.claude/settings.json
+!.claude/skills/
+
+# Cross-machine sync manifests (e.g. Sideways)
+.swcopy
+.swsymlink
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Benchmark artifacts (machine-specific raw numbers + equivalence baseline)
+benchmark/results/
+benchmark/equivalence-baseline.json
+
+# OS
+.DS_Store
