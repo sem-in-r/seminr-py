@@ -4,7 +4,7 @@ Python implementation of SEM (Structural Equation Modeling) estimation — PLS-S
 
 ## Project Status
 
-Implementation in progress. The single source of truth is the port plan `.claude/plans/PLAN.port-seminr.md` (referenced from `CLAUDE.local.md`) — read it before making changes, keep it updated at all times. Deferred work and known gaps will be consolidated in `.claude/FUTURE.md` — check it before proposing new scope, and update it when deferring or shipping an item.
+**Complete and released — `seminr` 0.1.0 is published on PyPI (2026-07-08).** The full in-scope surface is implemented, fixture-verified, and shipped. The port plan `.claude/plans/PLAN.port-seminr.md` (referenced from `CLAUDE.local.md`) is now **closed** and retained as the historical record — read it for context, but there is no open work tracked there. Deferred work and known gaps live in `.claude/FUTURE.md` — check it before proposing new scope, and update it when deferring or shipping an item. Releases go out via a `v*` tag → `.github/workflows/release.yml` (OIDC trusted publishing); bump `__version__` in `src/seminr/__init__.py` and add a `CHANGELOG.md` entry first.
 
 ## Scope (planned)
 
