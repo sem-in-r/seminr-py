@@ -1,6 +1,6 @@
 #!/usr/bin/env python
 """Bit-identical equivalence guard for the performance pass -- the Python analog
-of seminr's ``bench/equivalence.R`` and semints' ``benchmark/equivalence.ts``.
+of seminr's ``bench/equivalence.R`` and seminr-ts' ``benchmark/equivalence.ts``.
 
 Runs every heavy PLS routine over the mobi/ECSI models with fixed seeds/indices,
 serializes all numeric outputs, and compares them against a captured baseline at
@@ -13,7 +13,7 @@ The baseline (``benchmark/equivalence-baseline.json``, git-ignored, machine
 independent -- pure fp arithmetic) is captured before any optimization and kept
 for the life of the pass. Any optimization that changes a single bit of any
 output fails the compare -- that is the safety net that lets us reject
-fp-order-changing "optimizations" (plan pitfall 15, semints Q1).
+fp-order-changing "optimizations" (plan pitfall 15, seminr-ts Q1).
 
 R parity remains the job of the golden-fixture test suite (``uv run pytest``);
 this guards refactor safety only.

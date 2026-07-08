@@ -1,6 +1,6 @@
 """Covariance-based SEM (CBSEM/CFA): a from-scratch lavaan-parity ML estimator.
 
-Ports ``../semints/src/cbsem/`` module-by-module: lavaan model-syntax generation,
+Ports ``../seminr-ts/src/cbsem/`` module-by-module: lavaan model-syntax generation,
 the std.lv parameter table, LISREL Sigma assembly, the ML discrepancy function
 with analytic gradient, the standardized solution, expected-information standard
 errors, the ~21 fit measures, ten Berge factor scores, CBSEM interactions/HOC,

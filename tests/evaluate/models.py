@@ -1,6 +1,6 @@
 """The five estimated models matching the ``M7_evaluation_*`` fixtures.
 
-Ports ``../semints/tests/evaluate/models.ts``: m1 composite, m2 full ECSI,
+Ports ``../seminr-ts/tests/evaluate/models.ts``: m1 composite, m2 full ECSI,
 m3 reflective/PLSc, m4pi product-indicator interaction, m5 HOC two-stage.
 """
 

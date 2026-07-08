@@ -1,6 +1,6 @@
 """Bootstrap mechanics on the tiny model + summary helpers (Slice 6).
 
-Ported from ``../semints/tests/bootstrap/bootstrap.test.ts``: index injection,
+Ported from ``../seminr-ts/tests/bootstrap/bootstrap.test.ts``: index injection,
 descriptives math (mean/SD across replications), failed-replication dropping and
 counting, default-resampler seed reproducibility, the named-argument form, and
 ``total_effects`` / ``boot_t_values`` / ``boot_percentile_cis`` /

@@ -1,6 +1,6 @@
 """The README usage example, verified as a test so the documentation cannot rot.
 
-Mirrors ``../semints/tests/readme-example.test.ts``. Keep this in sync with the
+Mirrors ``../seminr-ts/tests/readme-example.test.ts``. Keep this in sync with the
 "Usage" section of ``README.md``: the code below is the same specify -> estimate
 -> bootstrap flow, with ``load_your_data()`` standing in for the bundled mobi
 loader.

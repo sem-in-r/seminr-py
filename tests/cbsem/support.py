@@ -1,6 +1,6 @@
 """Shared helpers for CBSEM parity tests.
 
-Ports ``../semints/tests/cbsem/helpers.ts``: fixture-parTable tuple extraction
+Ports ``../seminr-ts/tests/cbsem/helpers.ts``: fixture-parTable tuple extraction
 and the estimated free-parameter vector ordered by lavaan free index. The
 ``expect_testthat_equal`` comparator itself lives in ``tests/helpers/fixtures.py``.
 """

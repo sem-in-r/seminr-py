@@ -3,7 +3,7 @@
 Direct Antecedents (``predict_DA``, the default) predicts each construct from
 its direct antecedent scores; Earliest Antecedents (``predict_EA``) propagates
 scores from the purely exogenous constructs through the structural model in
-dependency order. Ports semints ``src/predict/techniques.ts``.
+dependency order. Ports seminr-ts ``src/predict/techniques.ts``.
 """
 
 from __future__ import annotations

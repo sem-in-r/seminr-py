@@ -2,7 +2,7 @@
 
 The default resampler is deterministic within Python for a given seed
 (documented as NOT R-identical -- exact R parity needs an injected index
-matrix). Ported in spirit from ``../semints/tests/bootstrap/bootstrap.test.ts``
+matrix). Ported in spirit from ``../seminr-ts/tests/bootstrap/bootstrap.test.ts``
 (mulberry32 block), adapted to numpy's PCG64 Generator.
 """
 

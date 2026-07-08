@@ -122,7 +122,7 @@ def it_criteria(model: PlsModel) -> NamedMatrix:
 def compute_itcriteria_weights(it_criteria_values: Sequence[float]) -> list[float]:
     """Akaike weights over IT-criterion values (compute_metrics.R:102-107).
 
-    Deliberate deviation (mirrors semints): seminr's ``min()`` is poisoned by any
+    Deliberate deviation (mirrors seminr-ts): seminr's ``min()`` is poisoned by any
     NA (its ``na.rm = TRUE`` only guards the sum); here NaN entries are skipped in
     both the minimum and the sum, so a NaN entry yields a NaN weight without
     corrupting the others.

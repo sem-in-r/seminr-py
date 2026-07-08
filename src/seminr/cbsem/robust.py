@@ -2,7 +2,7 @@
 continuous complete data, single group, no meanstructure:
 ``se="robust.huber.white"`` (sandwich), ``test="yuan.bentler.mplus"``.
 
-Provenance (digested in ``../semints/.claude/plans/PLAN.cbsem-robust.md`` F1):
+Provenance (digested in ``../seminr-ts/.claude/plans/PLAN.cbsem-robust.md`` F1):
 
 - observed information = numeric Hessian of the analytic gradient of the unit
   objective ``0.5*F`` (lav_model_hessian.R:3-129: 4-point central difference,
@@ -17,7 +17,7 @@ Provenance (digested in ``../semints/.claude/plans/PLAN.cbsem-robust.md`` F1):
 - the independence (baseline) model gets identical treatment; its observed
   information is diagonal ``0.5/s_jj^2``, so ``E.inv_b = diag(2 s_jj^2)``.
 
-Ports ``../semints/src/cbsem/robust.ts`` line-by-line.
+Ports ``../seminr-ts/src/cbsem/robust.ts`` line-by-line.
 """
 
 from __future__ import annotations

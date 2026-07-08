@@ -5,7 +5,7 @@ robust three-column layout; the scaled/robust columns are NaN until the MLR
 robust layer lands in Slice 17), composite reliability (rhoC/AVE), loadings, the
 standardized/parameter solution tables, and -- for CBSEM -- the R^2 + path
 coefficients, antecedent VIFs, and construct correlations. Ports
-``../semints/src/cbsem/{summary,summarize}.ts``.
+``../seminr-ts/src/cbsem/{summary,summarize}.ts``.
 
 ``rho_c_ave`` and ``antecedent_vifs`` live in ``evaluate/_shared.py`` (the PLS
 evaluation suite reuses them); they are re-exported here so ``cbsem`` consumers

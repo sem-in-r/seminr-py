@@ -1,6 +1,6 @@
 """Single-shot PLS prediction core + direct out-of-sample ``predict``.
 
-Ports semints ``src/predict/predict.ts`` (seminr's ``predict.seminr_model``,
+Ports seminr-ts ``src/predict/predict.ts`` (seminr's ``predict.seminr_model``,
 feature_plspredict.R:375-401, with the prediction chain and interaction predict
 paths of :60-286). :func:`predict_on_data` is shared by the cross-validated
 :func:`seminr.predict.predict_pls.predict_pls` (per fold) and the public direct

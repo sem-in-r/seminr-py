@@ -1,6 +1,6 @@
 """Interaction-method unit tests (Slice 7.1a).
 
-Ported from ``../semints/tests/specify/interactions.test.ts``. Exercises the
+Ported from ``../seminr-ts/tests/specify/interactions.test.ts``. Exercises the
 three generation methods against the M4 fixtures (product-indicator items,
 orthogonal residuals + ortho_coefs, two-stage score column), the
 ``interaction_term``/``quadratic_term`` builders (incl. quadratic's two_stage

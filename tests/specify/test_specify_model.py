@@ -1,6 +1,6 @@
 """Tests for ``specify_model``/``extract_models`` and the estimator ``model=`` bundle.
 
-Port of semints ``tests/specify/specifyModel.test.ts`` (seminr
+Port of seminr-ts ``tests/specify/specifyModel.test.ts`` (seminr
 ``specify_models.R``): bundle measurement/structural/association components and
 resolve them against explicit overrides, and confirm every estimator accepts the
 bundle form equivalently to the component form.

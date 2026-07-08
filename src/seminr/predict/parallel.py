@@ -2,7 +2,7 @@
 
 Folds are chunked contiguously across workers and scattered back to original row
 order by :func:`assemble_prediction`; the result is identical to the sequential
-``predict_pls`` for the same ordering/folds. Ports semints ``predict/parallel.ts``
+``predict_pls`` for the same ordering/folds. Ports seminr-ts ``predict/parallel.ts``
 + ``predict/chunk.ts``, adapted to ``concurrent.futures.ProcessPoolExecutor``.
 
 The worker request carries plain picklable data: the estimation spec serialized

@@ -1,6 +1,6 @@
 """Shared ECSI-on-mobi model specifications for the benchmark + equivalence harnesses.
 
-Mirrors ``../semints/benchmark/run.ts`` / ``equivalence.ts`` model structures so the
+Mirrors ``../seminr-ts/benchmark/run.ts`` / ``equivalence.ts`` model structures so the
 Python numbers land beside the TypeScript ones. Both harnesses import from here so
 the composite / PLSc / mode-B / interaction / HOC specs are defined exactly once.
 """
@@ -139,7 +139,7 @@ def cuex1_below_8(data: Dataset) -> np.ndarray:
 def make_large_n(n: int, *, seed: int = 123) -> Dataset:
     """Synthetic large-N dataset: resample mobi rows with light Gaussian jitter.
 
-    Seeded and reproducible. Values differ from semints' generator (different RNG);
+    Seeded and reproducible. Values differ from seminr-ts' generator (different RNG);
     only the shape (n x 24, same columns) matches -- this scenario measures raw
     estimation throughput at scale, not cross-runtime numeric parity.
     """

@@ -4,7 +4,7 @@ Mirrors seminr's ``process_cbsem_interactions``: ``product_indicator`` and
 ``orthogonal`` reuse the shared PLS closures (they only read data + mmMatrix);
 ``two_stage`` runs a first-stage CFA (forced to ML) and multiplies its ten Berge
 scores into a single product column. Every generated measurement row is coerced
-reflective (type ``C``). Ports ``../semints/src/cbsem/interactions.ts``.
+reflective (type ``C``). Ports ``../seminr-ts/src/cbsem/interactions.ts``.
 """
 
 from __future__ import annotations

@@ -6,8 +6,9 @@ in :mod:`benchmark.run`:
 * ``SEMINR_REFERENCE`` -- seminr's own performance report medians (R 4.5.3 on an
   Apple M1 Pro), ``baseline`` = ``develop`` @ ``b9410fe`` (pre-optimization),
   ``optimized`` = the ``performance`` branch (PR #419, bit-identical outputs).
-* ``SEMINTS_REFERENCE`` -- the completed TypeScript/Bun port's optimized medians
-  (``../semints/benchmark/results/semints-f363533.json``, same scenarios/params).
+* ``SEMINR_TS_REFERENCE`` -- the completed TypeScript/Bun port's optimized medians
+  (from the seminr-ts port's committed final-commit benchmark results, same
+  scenarios/params).
 
 These are *reference columns only* -- different runtimes (R over compiled BLAS,
 Bun/JS JIT, CPython over NumPy/BLAS) on possibly different machines. Treat them
@@ -32,9 +33,9 @@ SEMINR_REFERENCE: dict[str, dict[str, float]] = {
     "bootstrap_interaction": {"baseline": 6.32, "optimized": 3.969},
 }
 
-#: semints (TypeScript/Bun) optimized medians (seconds), from
-#: ``../semints/benchmark/results/semints-f363533.json`` (its final commit).
-SEMINTS_REFERENCE: dict[str, float] = {
+#: seminr-ts (TypeScript/Bun) optimized medians (seconds), transcribed from the
+#: seminr-ts port's committed benchmark results at its final commit.
+SEMINR_TS_REFERENCE: dict[str, float] = {
     "estimate_composite": 0.005,
     "estimate_plsc": 0.004,
     "estimate_largeN": 0.022,

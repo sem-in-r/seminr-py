@@ -1,6 +1,6 @@
 """Failing tests for ``seminr.math.solve`` (Slice 2.1b).
 
-Ported from ``../semints/tests/math/solve.test.ts`` plus an R-verifiable OLS
+Ported from ``../seminr-ts/tests/math/solve.test.ts`` plus an R-verifiable OLS
 case. ``solve`` raises on a singular matrix; ``ols`` computes solve(X'X, X'y).
 """
 

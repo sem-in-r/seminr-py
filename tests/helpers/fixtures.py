@@ -1,7 +1,7 @@
 """Load the R-generated golden fixtures and compare matrices at parity tolerances.
 
-This is the Python counterpart of ``../semints/tests/helpers/fixtures.ts`` plus
-``../semints/tests/cbsem/helpers.ts``. The loader decodes the row-major
+This is the Python counterpart of ``../seminr-ts/tests/helpers/fixtures.ts`` plus
+``../seminr-ts/tests/cbsem/helpers.ts``. The loader decodes the row-major
 ``{rows, cols, values}`` matrices (re-boxing jsonlite's ``auto_unbox`` collapse
 of length-1 vectors, mapping R ``NA`` -> ``NaN``, converting 1-based R index
 matrices to 0-based). The comparators implement the tiered tolerances from the
@@ -72,7 +72,7 @@ def _rebox(node: dict[str, Any]) -> tuple[list[str], list[str], list[list[Any]]]
     """Undo jsonlite ``auto_unbox``: re-inflate scalar names and collapsed vectors.
 
     A length-1 vector becomes a bare scalar, so a single-row / single-column
-    matrix loses a dimension. Mirrors semints' ``normalizeMatrices``.
+    matrix loses a dimension. Mirrors seminr-ts' ``normalizeMatrices``.
     """
     rows = node["rows"]
     cols = node["cols"]
@@ -171,7 +171,7 @@ def expect_testthat_equal(
     a per-cell absolute cap flagging localized blowups. lavaan's nlminb stops
     ~1.5e-5 from the exact optimum, so exact per-cell 1e-5 agreement against
     lavaan output is unattainable by construction. Ported from
-    ``../semints/tests/cbsem/helpers.ts``. Fixture ``NA`` cells require ``NaN``.
+    ``../seminr-ts/tests/cbsem/helpers.ts``. Fixture ``NA`` cells require ``NaN``.
     """
     a = _as_values(actual)
     e = expected.values

@@ -1,6 +1,6 @@
 """M4 interaction parity with seminr, all three methods (Slice 7.1b).
 
-Ported from ``../semints/tests/estimate/parity-interactions.test.ts``. Each of
+Ported from ``../seminr-ts/tests/estimate/parity-interactions.test.ts``. Each of
 product_indicator / orthogonal / two_stage estimates the M4 model
 (Image + Expectation + Value + Image*Expectation -> Satisfaction) and matches the
 R-generated fixtures at 1e-5 on paths, loadings, weights, R-squared, and the

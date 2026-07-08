@@ -1,6 +1,6 @@
 """Higher-order construct parity with seminr (Slice 8.1b).
 
-Ported from ``../semints/tests/estimate/parity-hoc.test.ts``. M5 (two-stage HOC)
+Ported from ``../seminr-ts/tests/estimate/parity-hoc.test.ts``. M5 (two-stage HOC)
 matches stage-2 paths, combined loadings/weights, R-squared, iterations, and the
 first-stage model at 1e-5; M5b combines a HOC with a two-stage interaction. A
 smoke test bootstraps the HOC model with fixed indices and checks the boot

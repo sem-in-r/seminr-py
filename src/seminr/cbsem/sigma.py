@@ -33,7 +33,7 @@ class ModelMatrices:
     """The LISREL model matrices materialized from a free-parameter vector.
 
     Not frozen: :func:`~seminr.cbsem.ml_fit.fit_ml` sign-normalizes the fitted
-    matrices in place (mirrors semints' ``signNormalize``).
+    matrices in place (mirrors seminr-ts' ``signNormalize``).
     """
 
     #: observed x latents (``lambda_`` avoids the Python keyword).

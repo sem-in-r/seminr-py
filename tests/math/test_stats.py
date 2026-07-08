@@ -1,6 +1,6 @@
 """Failing tests for ``seminr.math.stats`` (Slice 2.1a).
 
-R-reference values ported from ``../semints/tests/math/stats.test.ts`` (these are
+R-reference values ported from ``../seminr-ts/tests/math/stats.test.ts`` (these are
 R-computed at high precision). All denominators are n-1 (R's ``sd``/``cov``/
 ``cor``); zero-variance standardization raises.
 """

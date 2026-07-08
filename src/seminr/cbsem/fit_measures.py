@@ -1,9 +1,9 @@
 """Fit measures matching lavaan's ``fitMeasures()`` under estimator ML, single
 group, complete data, no meanstructure.
 
-Ports ``../semints/src/cbsem/fitMeasures.ts`` for the standard (ML) block. The
+Ports ``../seminr-ts/src/cbsem/fitMeasures.ts`` for the standard (ML) block. The
 noncentral chi-square inversions for the RMSEA confidence interval and close-fit
-p-values go through :data:`scipy.stats.ncx2` rather than semints' hand-rolled
+p-values go through :data:`scipy.stats.ncx2` rather than seminr-ts' hand-rolled
 series. The Yuan-Bentler-Mplus ``.scaled``/``.robust`` columns arrive with the
 MLR robust layer (Slice 17); the incremental-fit and RMSEA helpers already carry
 the ``c_hat`` parameters that block needs.

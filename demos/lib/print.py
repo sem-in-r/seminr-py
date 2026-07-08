@@ -3,7 +3,7 @@
 A pure aligned-table renderer plus the ``format_pls_*`` helpers that lay
 PLSpredict / PLS-MGA results out like seminr's ``print.summary.*`` methods
 (report_summary.R), with NaN cells printed as ``"."`` (R's ``na.print``
-default). Ported from ``../semints/demos/lib/print.ts``.
+default). Ported from ``../seminr-ts/demos/lib/print.ts``.
 """
 
 from __future__ import annotations

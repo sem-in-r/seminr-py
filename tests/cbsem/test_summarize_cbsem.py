@@ -1,6 +1,6 @@
 """summarize(cfa_model) / summarize(cbsem_model) structure (cbsem/summary.py).
 
-Ports ``../semints/tests/cbsem/summarize.test.ts``: C1 CFA reliability/fit/
+Ports ``../seminr-ts/tests/cbsem/summarize.test.ts``: C1 CFA reliability/fit/
 loadings and C2 CBSEM quality + paths tables. Robust (scaled/robust) columns are
 NaN under ML until Slice 17.
 """

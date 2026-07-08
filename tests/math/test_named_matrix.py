@@ -1,6 +1,6 @@
 """Failing tests for ``seminr.math.NamedMatrix`` (Slice 2.1b).
 
-Ported from ``../semints/tests/math/matrix.test.ts`` (name-addressable get/set,
+Ported from ``../seminr-ts/tests/math/matrix.test.ts`` (name-addressable get/set,
 matmul, transpose, zeros), adapted to a frozen, functionally-updated value class:
 ``set`` returns a new matrix rather than mutating in place.
 """

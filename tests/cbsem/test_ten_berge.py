@@ -1,6 +1,6 @@
 """Ten Berge correlation-preserving factor scores (ten_berge.py).
 
-Ports ``../semints/tests/cbsem/tenBerge.test.ts``: C3 doc CFA + C3 ECSI SEM
+Ports ``../seminr-ts/tests/cbsem/tenBerge.test.ts``: C3 doc CFA + C3 ECSI SEM
 weights/scores vs seminr's ``calc_ten_berge_scores`` (N-denominator item SDs).
 """
 

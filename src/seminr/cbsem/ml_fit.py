@@ -159,7 +159,7 @@ def _extract_theta(pt: CbsemParTable, m: ModelMatrices) -> npt.NDArray[np.float6
 
 
 #: Gradient infinity-norm below which a stalled optimizer run still counts as
-#: converged (mirrors semints' ``stallGradTol``). At ``gtol=1e-9`` SciPy's BFGS
+#: converged (mirrors seminr-ts' ``stallGradTol``). At ``gtol=1e-9`` SciPy's BFGS
 #: reaches the fixture optimum (grad ~1e-8) but reports precision-loss rather
 #: than success; the true interior optimum is well within this bound.
 STALL_GRAD_TOL = 1e-6
@@ -179,7 +179,7 @@ def fit_ml(
     double-precision floor (Q8): SciPy's Wolfe line search reaches the same
     optimum lavaan's BFGS-polished fixtures were generated at. SciPy reports
     ``success=False`` (precision loss) once objective decrease dies on the flat
-    ridge, so -- as in semints -- a run with gradient infinity-norm below
+    ridge, so -- as in seminr-ts -- a run with gradient infinity-norm below
     :data:`STALL_GRAD_TOL` still counts as converged.
     """
     x0 = np.asarray(start, dtype=np.float64) if start is not None else starting_values(pt, s)

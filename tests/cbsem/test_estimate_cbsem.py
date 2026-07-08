@@ -1,6 +1,6 @@
 """End-to-end estimate_cfa / estimate_cbsem orchestration (C2/C4/C5/C6).
 
-Ports ``../semints/tests/cbsem/estimateCbsem.test.ts`` and the point-estimate
+Ports ``../seminr-ts/tests/cbsem/estimateCbsem.test.ts`` and the point-estimate
 parts of ``orthogonalInteraction.test.ts`` (C6). The MLR robust assertions in
 those TS files land with Slice 17; here every model is estimated ``estimator="ML"``.
 """
@@ -192,7 +192,7 @@ class TestEstimateCbsemC6Orthogonal:
         expect_testthat_equal(model.item_weights, to_matrix(fx["tenBerge"]["weights"]), RIDGE)
 
     def test_summary_reliability_and_paths(self) -> None:
-        # Ports the summarizeCbsem block of semints orthogonalInteraction.test.ts:
+        # Ports the summarizeCbsem block of seminr-ts orthogonalInteraction.test.ts:
         # the orthogonal interaction construct flows through the CBSEM summary.
         fx = load_fixture("cbsem-C6_intxn_orthogonal")
         model = estimate_cbsem(mobi, _c6_mm, _c6_sm, estimator="ML")

@@ -83,7 +83,7 @@ Result matrices are `NamedMatrix` values: index them by row/column name with
 - **[seminr](https://github.com/sem-in-r/seminr)** (R, GPL-3.0) by Soumya Ray,
   Nicholas Danks, and contributors — the authoritative reference for behavior
   and the source of every golden fixture in this repository.
-- **[semints](https://github.com/sem-in-r/semints)** (TypeScript, GPL-3.0) — a
+- **[seminr-ts](https://github.com/sem-in-r/seminr-ts)** (TypeScript, GPL-3.0) — a
   completed, fixture-verified port of the same package. Its module layout,
   algorithm digests, and fixtures are reused directly here.
 
@@ -97,7 +97,7 @@ differ from R even at the same nominal seed. For exact parity with a specific R
 run, inject the resample indices directly: `bootstrap_model(model, nboot=n,
 indices=matrix)`, where `matrix` is an `nboot x n` array of 0-based row indices
 (the parity tests feed R's exported index matrix this way). A custom `resampler`
-can also be supplied. This mirrors the semints port's decision (its plan Q3/Q5).
+can also be supplied. This mirrors the seminr-ts port's decision (its plan Q3/Q5).
 
 ## Performance
 

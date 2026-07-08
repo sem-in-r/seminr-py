@@ -3,7 +3,7 @@
 Process interactions, lavaanify names (``*`` -> ``_x_``), generate syntax, fit by
 ML (``std.lv=TRUE`` semantics), then derive the seminr-shaped results (factor
 loadings incl. HOC merge, ten Berge scores, standardized path coefficients).
-Ports ``../semints/src/cbsem/estimateCbsem.ts``.
+Ports ``../seminr-ts/src/cbsem/estimateCbsem.ts``.
 """
 
 from __future__ import annotations

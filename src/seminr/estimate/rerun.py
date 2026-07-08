@@ -1,6 +1,6 @@
 """Re-estimate a fitted PLS model with selectively overridden inputs.
 
-Ports semints ``src/estimate/rerun.ts`` (seminr's ``rerun.pls_model``,
+Ports seminr-ts ``src/estimate/rerun.ts`` (seminr's ``rerun.pls_model``,
 estimate_pls.R:227-300): every argument defaults to the value stored on the
 fitted model, so ``rerun(model)`` reproduces the original estimation exactly and
 each keyword overrides a single input (data, measurement/structural model, the

@@ -1,7 +1,7 @@
 """Parallel bootstrap must equal the sequential bootstrap EXACTLY (Slice 19).
 
 Same descriptives, per-replication order preserved across chunks, fail counting
-preserved. Ports the intent of semints ``bootstrap/parallel.ts`` +
+preserved. Ports the intent of seminr-ts ``bootstrap/parallel.ts`` +
 ``bootstrap/chunk.ts``, adapted to ``concurrent.futures.ProcessPoolExecutor``
 (spawn). Worker counts and nboot are kept small for speed/determinism.
 """

@@ -1,6 +1,6 @@
 """~21 fit measures matching lavaan under estimator ML (fit_measures.py).
 
-Ports ``../semints/tests/cbsem/fitMeasures.test.ts``: C3 doc CFA + C3 ECSI SEM,
+Ports ``../seminr-ts/tests/cbsem/fitMeasures.test.ts``: C3 doc CFA + C3 ECSI SEM,
 each key checked at the fixture's own precision (RMSEA CI and SRMR go through
 scipy's noncentral chi-square rather than a hand-rolled series).
 """

@@ -1,6 +1,6 @@
 """Expected-information SEs, delta-method std SEs, and the solution tables.
 
-Ports ``../semints/tests/cbsem/standardErrors.test.ts``. The C3 doc CFA and the
+Ports ``../seminr-ts/tests/cbsem/standardErrors.test.ts``. The C3 doc CFA and the
 C3 ECSI SEM are estimated once at module load (mirroring the TS top-level
 awaits); SEs are compared to lavaan ``se="standard"`` at the tiered tolerances.
 """

@@ -2,7 +2,7 @@
 
 Folds are chunked contiguously across workers and scattered back to original row
 order; the result is identical to ``predict_pls`` for the same ordering/folds.
-Ports the intent of semints ``predict/parallel.ts`` + ``predict/chunk.ts``.
+Ports the intent of seminr-ts ``predict/parallel.ts`` + ``predict/chunk.ts``.
 """
 
 import numpy as np

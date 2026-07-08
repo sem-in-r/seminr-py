@@ -1,6 +1,6 @@
 """Failing tests for estimate_pls orchestration + missing-data handling (Slice 4.1d/4.2).
 
-Ported from ``../semints/tests/estimate/estimatePls.test.ts`` and the
+Ported from ``../seminr-ts/tests/estimate/estimatePls.test.ts`` and the
 missing-data-report checks in ``missing.test.ts``.
 """
 

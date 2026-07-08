@@ -1,6 +1,6 @@
 """Failing tests for the structural-model DSL (Slice 3.1b).
 
-Ported from ``../semints/tests/specify/relationships.test.ts``. R's
+Ported from ``../seminr-ts/tests/specify/relationships.test.ts``. R's
 ``paths(from = ..., to = ...)`` becomes ``paths(from_=..., to=...)`` because
 ``from`` is a Python keyword; positional use is unchanged.
 """

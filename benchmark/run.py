@@ -1,6 +1,6 @@
 #!/usr/bin/env python
 """seminr-py performance benchmark -- mirrors seminr's ``bench/benchmark.R`` and
-the semints ``benchmark/run.ts`` scenario-for-scenario, so the Python port's
+the seminr-ts ``benchmark/run.ts`` scenario-for-scenario, so the Python port's
 wall-clock lands directly beside seminr's R baselines and the TypeScript port's
 optimized medians.
 
@@ -28,7 +28,7 @@ parity (the golden-fixture test suite is the correctness contract, and
 ``benchmark/equivalence.py`` is the tolerance-0 refactor-safety contract).
 
 The reference columns (``sr-base``/``sr-opt`` = seminr develop/performance,
-``sints`` = the TypeScript port) come from :mod:`benchmark.reference`. They are
+``ts-ref`` = the TypeScript port) come from :mod:`benchmark.reference`. They are
 different runtimes on possibly different machines -- order-of-magnitude context,
 not a controlled cross-runtime benchmark. Sub-10 ms rows are timer noise.
 """
@@ -66,7 +66,7 @@ from benchmark.models import (  # noqa: E402
 from benchmark.reference import (  # noqa: E402
     SEMINR_ENV,
     SEMINR_REFERENCE,
-    SEMINTS_REFERENCE,
+    SEMINR_TS_REFERENCE,
 )
 
 from seminr import bootstrap_model, estimate_pls, estimate_pls_mga, predict_pls  # noqa: E402
@@ -282,23 +282,23 @@ def print_comparison(results: list[Result]) -> None:
     print("\n" + "=" * 78)
     print("COMPARISON (median seconds; ratio = seminr baseline / seminr-py)")
     print("=" * 78)
-    header = f"  {'Scenario':<24}{'sem-py':>9}{'sr-base':>9}{'sr-opt':>9}{'sints':>9}  vs sr-base"
+    header = f"  {'Scenario':<24}{'sem-py':>9}{'sr-base':>9}{'sr-opt':>9}{'ts-ref':>9}  vs sr-base"
     print(header)
     print("-" * 78)
     for r in results:
         ref = SEMINR_REFERENCE.get(r.key)
-        sints = SEMINTS_REFERENCE.get(r.key)
+        ts_ref = SEMINR_TS_REFERENCE.get(r.key)
         base = ref["baseline"] if ref else float("nan")
         opt = ref["optimized"] if ref else float("nan")
         ratio = base / r.median if ref and r.median > 0 else float("nan")
         tag = f"x{ratio:.2f} {'faster' if ratio >= 1 else 'slower'}" if np.isfinite(ratio) else "-"
         print(
             f"  {r.key:<24}{r.median:>9.3f}{base:>9.3f}"
-            f"{opt:>9.3f}{(sints if sints is not None else float('nan')):>9.3f}  {tag}"
+            f"{opt:>9.3f}{(ts_ref if ts_ref is not None else float('nan')):>9.3f}  {tag}"
         )
     print(
         "\n  sem-py = this run | sr-base/sr-opt = seminr develop/performance"
-        " | sints = TS port (all reference)"
+        " | ts-ref = TS port (all reference)"
     )
 
 

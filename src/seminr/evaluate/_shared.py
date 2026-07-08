@@ -1,6 +1,6 @@
 """Reliability/VIF formulas shared between PLS evaluation and CBSEM summaries.
 
-In semints these live in ``src/cbsem/summary.ts`` and the PLS evaluation suite
+In seminr-ts these live in ``src/cbsem/summary.ts`` and the PLS evaluation suite
 reuses them. The CBSEM module lands in Phase 3 of this port, so the formulas are
 hosted here for now; ``cbsem/summary.py`` will import them (or they move) when
 that slice arrives. Both mirror seminr: rhoC/AVE from nonzero loadings

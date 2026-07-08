@@ -1,6 +1,6 @@
 """rhoC/AVE and antecedent VIFs for CBSEM (cbsem/summary.py).
 
-Ports ``../semints/tests/cbsem/summary.test.ts``. The formulas are hosted in
+Ports ``../seminr-ts/tests/cbsem/summary.test.ts``. The formulas are hosted in
 ``evaluate/_shared.py`` and re-exported from ``cbsem/summary`` (plan Slice 10 note).
 """
 

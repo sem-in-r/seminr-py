@@ -1,6 +1,6 @@
 # seminr-py
 
-Python implementation of SEM (Structural Equation Modeling) estimation — PLS-SEM and covariance-based SEM (CBSEM/CFA) — ported from the [seminr](https://github.com/sem-in-r/seminr) R package (sibling repo at `../seminr/`), in the same vein as the completed TypeScript port `../semints/`.
+Python implementation of SEM (Structural Equation Modeling) estimation — PLS-SEM and covariance-based SEM (CBSEM/CFA) — ported from the [seminr](https://github.com/sem-in-r/seminr) R package (sibling repo at `../seminr/`), in the same vein as the completed TypeScript port `../seminr-ts/`.
 
 ## Project Status
 
@@ -13,9 +13,9 @@ Full non-plotting seminr surface: specification DSL (constructs, composite/refle
 ## Reference implementations
 
 - `../seminr/R/` — authoritative R source for behavior (pin: seminr 2.5.0.9000 @ b9410fe). Key files: `estimate_simplePLS.R`, `estimate_pls.R`, `estimate_bootstrap.R`, `specify_constructs.R`, `specify_interactions.R`, `feature_higher_order.R`, `feature_plspredict.R`; for CBSEM: `estimate_cbsem.R`, `lavaan_syntax.R`, `compute_ten_berge.R`.
-- `../semints/src/` — completed TypeScript port; the architecture and algorithm template for this port. Its plans in `../semints/.claude/plans/` carry the full algorithm digests (required reading per phase — see this repo's plan).
+- `../seminr-ts/src/` — completed TypeScript port; the architecture and algorithm template for this port. Its plans in `../seminr-ts/.claude/plans/` carry the full algorithm digests (required reading per phase — see this repo's plan).
 
-Numerical parity with seminr on the bundled `mobi` dataset is the acceptance bar — golden fixtures (copied from semints, R-generated) live in `tests/fixtures/`; tolerances are tiered per the plan.
+Numerical parity with seminr on the bundled `mobi` dataset is the acceptance bar — golden fixtures (copied from seminr-ts, R-generated) live in `tests/fixtures/`; tolerances are tiered per the plan.
 
 ## Development
 

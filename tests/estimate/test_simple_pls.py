@@ -1,7 +1,7 @@
 """Failing tests for the simplePLS core loop (Slice 4.1a/4.1b).
 
 R-computed reference values ported verbatim from
-``../semints/tests/estimate/simplePls.test.ts`` (tiny 3-construct model).
+``../seminr-ts/tests/estimate/simplePls.test.ts`` (tiny 3-construct model).
 """
 
 import pytest

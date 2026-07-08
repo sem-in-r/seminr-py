@@ -138,7 +138,7 @@ def summarize_pls_boot(boot: BootModel, alpha: float = 0.05) -> PlsBootSummary:
         bootstrapped_total_paths=parse_boot_array(
             total_effects(path_coef), boot.boot_total_paths, alpha
         ),
-        # deliberate deviation (mirrors semints): seminr's total-indirect parser
+        # deliberate deviation (mirrors seminr-ts): seminr's total-indirect parser
         # hardcodes alpha = 0.05; we honor the caller's alpha here too.
         bootstrapped_total_indirect_paths=(
             parse_boot_array(total_indirect, indirect_replications, alpha) if has_indirect else None

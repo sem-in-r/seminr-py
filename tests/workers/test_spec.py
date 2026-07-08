@@ -2,7 +2,7 @@
 
 Everything crossing to a worker must be picklable plain data; interaction
 methods and missing/inner-weights strategies pass BY NAME (custom callables
-raise a clear error). Ports the intent of semints ``workers/spec.ts`` +
+raise a clear error). Ports the intent of seminr-ts ``workers/spec.ts`` +
 ``specify/serialize.ts``, adapted to Python multiprocessing (pickle, not
 structured clone).
 """

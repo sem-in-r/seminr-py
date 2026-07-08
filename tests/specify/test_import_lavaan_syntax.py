@@ -1,6 +1,6 @@
 """Tests for ``csem2seminr``/``lavaan2seminr`` (lavaan-syntax import).
 
-Port of semints ``tests/specify/importLavaanSyntax.test.ts`` (seminr
+Port of seminr-ts ``tests/specify/importLavaanSyntax.test.ts`` (seminr
 ``import_lavaan_syntax.R:28-92``): a minimal parser for the ``=~``/``<~``/``~``
 operators that bundles a ``specify_model`` result; ``<~`` maps to mode-B
 composites (the cSEM convention), ``=~`` to reflective constructs, ``~`` to

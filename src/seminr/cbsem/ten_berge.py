@@ -4,7 +4,7 @@ Mirrors seminr's ``calc_ten_berge_scores`` (``compute_ten_berge.R``) with inputs
 from the fitted model: std.lv loadings (``Lambda * latent SD``), latent
 correlations (``cor.lv``), and the raw item data standardized with
 **N-denominator** SDs (lavaan sampstat cov diag). Ports
-``../semints/src/cbsem/tenBerge.ts``.
+``../seminr-ts/src/cbsem/tenBerge.ts``.
 """
 
 from __future__ import annotations

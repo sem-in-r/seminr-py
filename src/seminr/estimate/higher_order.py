@@ -9,7 +9,7 @@ weights into full item-by-construct matrices.
 
 ``estimate_pls`` and this module form an intentional circular dependency (the
 first stage re-runs the full ``estimate_pls``); the back-edge is a local import
-inside :func:`prepare_higher_order_model`, mirroring semints' runtime-only cycle.
+inside :func:`prepare_higher_order_model`, mirroring seminr-ts' runtime-only cycle.
 """
 
 from __future__ import annotations

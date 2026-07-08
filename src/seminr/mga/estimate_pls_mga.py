@@ -1,6 +1,6 @@
 """PLS-MGA: significance of path differences between two data subgroups.
 
-Ports semints ``src/mga/estimatePlsMga.ts`` (seminr's ``estimate_pls_mga``,
+Ports seminr-ts ``src/mga/estimatePlsMga.ts`` (seminr's ``estimate_pls_mga``,
 estimate_pls_mga.R:45-120; Henseler, Ringle & Sinkovics 2009). The data is split
 by a boolean ``condition`` (TRUE rows = group 1); each group is re-estimated
 (:func:`seminr.estimate.rerun.rerun`) and bootstrapped, then per declared path

@@ -1,6 +1,6 @@
 """M1 + M2 composite-model parity with seminr (Slice 4.1c).
 
-Ported from ``../semints/tests/estimate/parity-basic.test.ts``. All exported
+Ported from ``../seminr-ts/tests/estimate/parity-basic.test.ts``. All exported
 estimates match the R-generated fixtures at 1e-5: path coefficients, outer
 loadings/weights, R-squared, iteration count, the first five construct-score
 rows, and per-construct |score| column-mean checksums.

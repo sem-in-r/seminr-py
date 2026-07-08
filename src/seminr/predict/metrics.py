@@ -2,7 +2,7 @@
 
 Per-item RMSE/MAE tables for PLS and LM predictions (in and out of sample),
 construct-level MSE/MAE + overfit ratio versus the reference scores, and the
-``summary.predict_pls_model`` object. Ports semints ``src/predict/metrics.ts``.
+``summary.predict_pls_model`` object. Ports seminr-ts ``src/predict/metrics.ts``.
 """
 
 from __future__ import annotations

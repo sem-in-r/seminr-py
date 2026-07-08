@@ -3,7 +3,7 @@
 Replication indices are generated up-front on the main thread (so the seed /
 resampler / injected-index parity target is unchanged) and chunked contiguously
 across workers; the concatenation of chunk results is bit-identical to the
-sequential ``[boot_replication(model, idx) for idx in indices]``. Ports semints
+sequential ``[boot_replication(model, idx) for idx in indices]``. Ports seminr-ts
 ``bootstrap/parallel.ts`` + ``bootstrap/chunk.ts``, adapted from Web Workers to
 ``concurrent.futures.ProcessPoolExecutor``.
 

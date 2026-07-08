@@ -1,15 +1,15 @@
 # Fixture provenance
 
 These golden fixtures and the `mobi` dataset were **copied verbatim** on
-2026-07-06 from the sibling semints repository (the completed TypeScript port):
+2026-07-06 from the sibling seminr-ts repository (the completed TypeScript port):
 
-- Source: `../semints/tests/fixtures/`
-- semints commit at copy time: `14a22f298ed1d5e194ae07d89624c69a78d77c3d`
+- Source: `../seminr-ts/tests/fixtures/`
+- seminr-ts commit at copy time: `14a22f298ed1d5e194ae07d89624c69a78d77c3d`
 
 The fixtures are not regenerated here. They are the shared test contract for
 both ports and are committed as-is. The R generator scripts that produced them
 live in [`../../scripts/`](../../scripts) (`generate-fixtures.R`,
-`generate-cbsem-fixtures.R`), also copied verbatim from semints.
+`generate-cbsem-fixtures.R`), also copied verbatim from seminr-ts.
 
 ## Upstream generation pins
 

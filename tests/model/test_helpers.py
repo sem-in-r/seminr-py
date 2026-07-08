@@ -3,7 +3,7 @@
 ``construct_mode`` is buildable from the specification slice; the PlsModel-scoped
 helpers (``all_factors``/``all_composites``/``construct_names``/``construct_items``/
 ``construct_type``) and the measurement-model filter ``all_non_interactions`` are
-the seminr-named public accessors exposed in Slice 18 (semints ``model/helpers.ts``
+the seminr-named public accessors exposed in Slice 18 (seminr-ts ``model/helpers.ts``
 + ``constructs.ts::nonInteractionSpecs``).
 """
 

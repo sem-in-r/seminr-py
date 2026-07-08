@@ -1,6 +1,6 @@
 """Failing tests for the measurement-model DSL (Slice 3.1a).
 
-Ported from ``../semints/tests/specify/constructs.test.ts``; adapted to R's
+Ported from ``../seminr-ts/tests/specify/constructs.test.ts``; adapted to R's
 argument names (``construct_name``/``item_names``/``weights``) which Python
 keyword arguments give natively (no named-form overloads needed).
 """

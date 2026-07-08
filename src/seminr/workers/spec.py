@@ -4,9 +4,9 @@ Everything crossing the process boundary must be picklable plain data. The
 measurement model may hold :class:`InteractionSpec` closures (not picklable), and
 the interaction methods + missing/inner-weights strategies must pass BY NAME so a
 worker can rebuild them; a custom (non-built-in) callable raises a clear error.
-Mirrors semints ``workers/spec.ts`` + ``specify/serialize.ts``, adapted to
+Mirrors seminr-ts ``workers/spec.ts`` + ``specify/serialize.ts``, adapted to
 Python's pickle-based ``ProcessPoolExecutor`` (a frozen dataclass suffices where
-semints needed a plain-object schema).
+seminr-ts needed a plain-object schema).
 """
 
 from __future__ import annotations

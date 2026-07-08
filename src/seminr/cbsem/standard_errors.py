@@ -5,7 +5,7 @@ The expected information is ``I_kl = 0.5 tr(Sigma^-1 dSigma_k Sigma^-1 dSigma_l)
 (the closed trace form of ``Delta^T A1 Delta`` with the duplication matrix, which
 it avoids materializing); ``VCOV = I^-1 / N``. Standardized-solution SEs use the
 delta method: ``J VCOV J^T`` with ``J`` the numeric Jacobian of the std.all
-transform. Ports ``../semints/src/cbsem/standardErrors.ts``.
+transform. Ports ``../seminr-ts/src/cbsem/standardErrors.ts``.
 """
 
 from __future__ import annotations

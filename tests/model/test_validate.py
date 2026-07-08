@@ -1,6 +1,6 @@
 """Failing tests for model-specification validation (Slice 3.1c).
 
-Ported from ``../semints/tests/model/validate.test.ts``.
+Ported from ``../seminr-ts/tests/model/validate.test.ts``.
 """
 
 import pytest

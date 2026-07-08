@@ -1,6 +1,6 @@
 """Failing tests for MmMatrix (Slice 3.1b).
 
-Ported from ``../semints/tests/model/mmMatrix.test.ts``, adapted to a frozen
+Ported from ``../seminr-ts/tests/model/mmMatrix.test.ts``, adapted to a frozen
 Python value class (transforms return new instances; ``from_`` replaces the
 reserved ``from``).
 """

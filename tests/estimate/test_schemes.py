@@ -1,7 +1,7 @@
 """Failing tests for outer modes and inner weighting schemes (Slice 4.1b).
 
 R-computed reference values ported verbatim from
-``../semints/tests/estimate/schemes.test.ts``.
+``../seminr-ts/tests/estimate/schemes.test.ts``.
 """
 
 import numpy as np

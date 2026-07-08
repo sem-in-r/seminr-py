@@ -1,6 +1,6 @@
 """PLSc consistency correction: rho_A and the M3 reflective-model parity (Slice 5).
 
-Ported from ``../semints/tests/estimate/consistent.test.ts``. ``rho_A`` per
+Ported from ``../seminr-ts/tests/estimate/consistent.test.ts``. ``rho_A`` per
 construct matches the M3 fixture; ``estimate_pls`` auto-applies PLSc whenever a
 reflective ("C") construct is present, so M3's paths/loadings/weights/rSquared
 match the R fixture and differ measurably from the uncorrected composite fit.

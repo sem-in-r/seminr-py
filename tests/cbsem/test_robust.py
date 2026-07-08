@@ -1,6 +1,6 @@
 """MLR robust layer parity (Slice 17, tasks 17.1a/17.1b).
 
-Ports ``../semints/tests/cbsem/robust.test.ts``: the sandwich (robust.huber.white)
+Ports ``../seminr-ts/tests/cbsem/robust.test.ts``: the sandwich (robust.huber.white)
 SEs on parameterEstimates + standardizedSolution, the Yuan-Bentler-Mplus scaled
 chisq, and the ``.scaled``/``.robust`` fit-measure columns -- all vs the ``mlr``
 key of the R-generated fixtures. Plus 17.1a unit tests for the observed-info
@@ -127,7 +127,7 @@ _c5_mm = constructs(
 _c5_sm = relationships(paths(["ImageSat", "Satisfaction", "Expectation"], "Loyalty"))
 
 
-# Models built once at module load (mirrors semints' top-level awaits).
+# Models built once at module load (mirrors seminr-ts' top-level awaits).
 _c1_model = estimate_cfa(mobi, _c1_mm, _c1_am, estimator="MLR")
 _c3_cfa_model = estimate_cfa(mobi, _c3_cfa_mm, _c3_cfa_am, estimator="MLR")
 _c3_model = estimate_cbsem(mobi, _c3_mm, _c3_sm, _c3_am, estimator="MLR")
@@ -254,7 +254,7 @@ class TestObservedInformation:
     def test_symmetric_and_matches_gradient_jacobian(self) -> None:
         est = _c1_model.estimation
         obs = observed_information(est.par_table, est.sample_cov, est.fit.theta)
-        # exactly symmetric (semints symmetrizes)
+        # exactly symmetric (seminr-ts symmetrizes)
         assert np.allclose(obs, obs.T, atol=0.0, rtol=0.0)
 
         # numeric Hessian of the analytic gradient: reproduce via an independent

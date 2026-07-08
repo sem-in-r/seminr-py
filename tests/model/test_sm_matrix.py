@@ -1,6 +1,6 @@
 """Failing tests for SmMatrix (Slice 3.1b).
 
-Ported from ``../semints/tests/model/smMatrix.test.ts``, adapted to a frozen
+Ported from ``../seminr-ts/tests/model/smMatrix.test.ts``, adapted to a frozen
 Python value class.
 """
 

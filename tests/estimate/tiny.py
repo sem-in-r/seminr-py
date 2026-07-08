@@ -1,7 +1,7 @@
 """Tiny synthetic 3-construct model shared by the Slice 4 unit tests.
 
 All expected values were computed with seminr internals in R (digits = 16) and
-are carried verbatim from ``../semints/tests/estimate/tiny.ts``.
+are carried verbatim from ``../seminr-ts/tests/estimate/tiny.ts``.
 """
 
 from __future__ import annotations

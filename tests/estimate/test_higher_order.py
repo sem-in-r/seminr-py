@@ -1,6 +1,6 @@
 """Higher-order construct unit tests (Slice 8.1a).
 
-Ported from ``../semints/tests/estimate/higherOrder.test.ts``. Covers
+Ported from ``../seminr-ts/tests/estimate/higherOrder.test.ts``. Covers
 ``expand_hoc_to_locs`` (rewiring HOC antecedent/outcome paths to its dimensions,
 including the no-antecedent case) and ``prepare_higher_order_model`` (appending
 first-stage dimension scores to the estimation data).

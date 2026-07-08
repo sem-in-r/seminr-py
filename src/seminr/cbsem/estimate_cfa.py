@@ -2,7 +2,7 @@
 
 The seminr model syntax resolves to the same ``MmMatrix`` the PLS routines use,
 then the from-scratch ML estimator (lavaan-equivalent under ``std.lv=TRUE``) fits
-it. Ports ``../semints/src/cbsem/estimateCfa.ts``.
+it. Ports ``../seminr-ts/src/cbsem/estimateCfa.ts``.
 
 Point estimates are identical under ``estimator="ML"`` and ``"MLR"`` (as in
 lavaan); the estimator selects only the inference layer. ``"MLR"`` -- seminr's

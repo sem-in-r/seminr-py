@@ -3,7 +3,7 @@
 Mirrors seminr's ``combine_first_order_second_order_loadings_cbsem``: item
 loadings come from ``lambda``; each first-order construct that measures a HOC
 gets a row carrying its loading on that HOC from ``beta``. Ports
-``../semints/src/cbsem/hoc.ts``.
+``../seminr-ts/src/cbsem/hoc.ts``.
 """
 
 from __future__ import annotations

@@ -1,6 +1,6 @@
 """PLS model-evaluation suite: reliability, validity, effects, descriptives.
 
-Ports semints ``src/evaluate/`` (seminr's ``evaluate_reliability.R``,
+Ports seminr-ts ``src/evaluate/`` (seminr's ``evaluate_reliability.R``,
 ``evaluate_validity.R``, ``evaluate_measurement_model.R``, ``evaluate_effects.R``,
 ``compute_metrics.R``, ``report_descriptives.R``). ``summarize_pls`` assembles
 these into the ``summary.seminr_model`` report shape.

@@ -3,7 +3,7 @@
 Mirrors seminr's S3 ``summary()`` methods. Dispatches PLS models
 (``kind == "pls"``), bootstrapped models (``kind == "boot"``), PLSpredict results
 (``kind == "predict_pls"``), and the covariance-based CFA/CBSEM models
-(``kind == "cfa"``/``"cbsem"``). semints keeps the dispatcher in
+(``kind == "cfa"``/``"cbsem"``). seminr-ts keeps the dispatcher in
 ``cbsem/summarize.ts``; this port hosts it at top level (Slice 10 decision) and
 extends it with the CBSEM kinds here rather than adding a separate module.
 """

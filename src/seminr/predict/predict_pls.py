@@ -1,6 +1,6 @@
 """PLSpredict: k-fold / LOOCV cross-validated predictions for a PLS model.
 
-Ports semints ``src/predict/predictPls.ts`` + ``src/predict/chunk.ts`` (seminr's
+Ports seminr-ts ``src/predict/predictPls.ts`` + ``src/predict/chunk.ts`` (seminr's
 ``predict_pls``, feature_plspredict.R:481-545, with the per-fold
 ``in_and_out_sample_predictions`` :600-673 and the LM benchmark :813-867). The
 only RNG is the one initial row shuffle; inject a 0-based ``ordering`` (fixtures

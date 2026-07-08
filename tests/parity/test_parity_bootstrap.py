@@ -1,6 +1,6 @@
 """M6 bootstrap parity with seminr, plus total_effects on M2 (Slice 6).
 
-Ported from ``../semints/tests/bootstrap/parity-bootstrap.test.ts``. Feeding the
+Ported from ``../seminr-ts/tests/bootstrap/parity-bootstrap.test.ts``. Feeding the
 R-exported resample-index matrix reproduces seminr's paths/loadings/weights/
 total-paths descriptives at 1e-5; ``total_effects`` matches M2's fixture.
 """

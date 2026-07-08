@@ -3,7 +3,7 @@
 Contiguous chunking (so the flattened results preserve replication/fold order)
 and an order-preserving ``ProcessPoolExecutor`` driver that pins the ``spawn``
 start method for macOS/Windows determinism (no fork-inherited state). Mirrors
-semints ``workers/pool.ts``, adapted from Web Workers to multiprocessing.
+seminr-ts ``workers/pool.ts``, adapted from Web Workers to multiprocessing.
 """
 
 from __future__ import annotations
