@@ -4,4 +4,4 @@ import seminr
 
 
 def test_import_and_version() -> None:
-    assert seminr.__version__ == "0.0.1.dev0"
+    assert seminr.__version__ == "0.1.0"

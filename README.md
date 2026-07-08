@@ -11,11 +11,20 @@ scratch, matching lavaan 0.6-21). The public API mirrors seminr's R names.
 
 Built one vertical slice at a time; the port is now functionally complete.
 
+## Installation
+
+```bash
+pip install seminr          # or: uv add seminr
+pip install "seminr[pandas]"  # optional: pandas DataFrame input + .to_dataframe()
+```
+
+Requires Python 3.11+. Runtime dependencies are NumPy and SciPy only.
+
 ## Status
 
-**Functionally complete; not yet published to PyPI.** The full non-plotting
-seminr surface is implemented and matches seminr on the bundled `mobi` dataset
-(1e-5 for PLS quantities; tiered tolerances for CBSEM):
+**Functionally complete.** The full non-plotting seminr surface is implemented
+and matches seminr on the bundled `mobi` dataset (1e-5 for PLS quantities;
+tiered tolerances for CBSEM):
 
 - **Specification DSL** — constructs, composite/reflective/higher-order
   composites, all three interaction methods (product-indicator, orthogonal,
@@ -38,7 +47,7 @@ Bootstrap, PLSpredict, and MGA accept an opt-in `cores=` argument for
 multiprocess parallelism. Out of scope: the plotting/presentation layer. See
 [`.claude/plans/PLAN.port-seminr.md`](.claude/plans/PLAN.port-seminr.md) for the
 full slice-by-slice history and [`.claude/FUTURE.md`](.claude/FUTURE.md) for
-deferred items. The one remaining step is the PyPI release itself.
+deferred items.
 
 ## Usage
 
