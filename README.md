@@ -127,6 +127,15 @@ The matplotlib set mirrors seminr's base-R statistical plots and returns
 `plot_interaction(model, "Image*Expectation", "Satisfaction")` /
 `slope_analysis(...)`, and `plot_predict_error(summarize(prediction), "CUSA1")`.
 
+## Examples
+
+- **[`notebooks/getting-started.ipynb`](notebooks/getting-started.ipynb)** — a
+  rendered walkthrough of the full PLS workflow on the ECSI `mobi` dataset
+  (specify → estimate → inspect → plot, plus bootstrapping and HTMT). It renders
+  inline on GitHub, so you can read it without running anything. **Start here.**
+- **[`demos/`](demos)** — runnable scripts for each model family (PLS, PLSc,
+  higher-order, interactions, MGA, PLSpredict, CBSEM/CFA, and plotting).
+
 ## Attribution
 
 - **[seminr](https://github.com/sem-in-r/seminr)** (R, GPL-3.0) by Soumya Ray,

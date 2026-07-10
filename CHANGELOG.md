@@ -31,6 +31,10 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - **`seminr[plot]` extra**: `pygraphviz` (bundled-Graphviz wheels) +
   `matplotlib`. Rendering falls back to a system `dot` executable; the DOT
   source never requires a renderer.
+- **Getting-started notebook** (`notebooks/getting-started.ipynb`): a rendered
+  end-to-end PLS walkthrough on the ECSI `mobi` dataset (specify → estimate →
+  inspect → plot, plus bootstrapping and HTMT), with a `notebooks` dependency
+  group for authoring/executing it.
 
 ## [0.1.0] - 2026-07-08
 

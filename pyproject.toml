@@ -58,6 +58,14 @@ dev = [
     "pygraphviz>=2.0",
     "matplotlib>=3.8",
 ]
+# Tooling to author/execute the notebooks under notebooks/ (opt-in):
+#   uv sync --group notebooks && uv run jupyter nbconvert --to notebook \
+#     --execute --inplace notebooks/getting-started.ipynb
+notebooks = [
+    "nbformat>=5",
+    "nbconvert>=7",
+    "ipykernel>=6",
+]
 
 [tool.hatch.version]
 path = "src/seminr/__init__.py"
