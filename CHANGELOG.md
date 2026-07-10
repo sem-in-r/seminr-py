@@ -6,6 +6,32 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Added
+
+- **Plotting layer** (port of seminr's `plot_dot.R` / `theme*.R` /
+  `plot_htmt.R` / `plot_results.R`): `plot(model)` returning a `SeminrPlot`
+  (inline Jupyter SVG, `.dot` source, `.save()` to svg/png/pdf/ps/webp/dot/gv),
+  `save_plot()` with R's last-plot cache, and `dot_graph()` for
+  specified/estimated/bootstrapped PLS models — the generated DOT is
+  string-identical to R seminr's (verified against R-generated fixtures in
+  `tests/fixtures/plots/`, including seminr's own committed testthat
+  snapshots).
+- **Theme system**: `seminr_theme_create()` (full ~60-option surface with R's
+  validation), `seminr_theme_default/academic/smart/dark()`, and
+  `seminr_theme_get/set()`.
+- **HTMT plot**: `plot_htmt()` / `dot_graph_htmt()` discriminant-validity
+  network for bootstrapped models (threshold coloring, `use_ci`,
+  `omit_threshold_edges`).
+- **CBSEM/CFA path diagrams**: net-new DOT design on the shared engine
+  (standardized loadings and paths, R² on endogenous constructs, dashed
+  bidirectional covariance arcs for latent and item-error covariances) — R
+  seminr delegates these to semPlot, so there is no R-parity contract here.
+- **Statistical plots** (matplotlib): `plot_scores`, `plot_reliability_table`,
+  `plot_interaction` / `slope_analysis`, `plot_predict_error`.
+- **`seminr[plot]` extra**: `pygraphviz` (bundled-Graphviz wheels) +
+  `matplotlib`. Rendering falls back to a system `dot` executable; the DOT
+  source never requires a renderer.
+
 ## [0.1.0] - 2026-07-08
 
 First public release: a functionally complete Python port of the
