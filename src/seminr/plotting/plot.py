@@ -63,9 +63,7 @@ class SeminrPlot:
     def show(self) -> None:
         """Render to a temporary SVG and open it in the default viewer."""
         svg = self._repr_svg_()
-        with tempfile.NamedTemporaryFile(
-            "w", suffix=".svg", delete=False, encoding="utf-8"
-        ) as fh:
+        with tempfile.NamedTemporaryFile("w", suffix=".svg", delete=False, encoding="utf-8") as fh:
             fh.write(svg)
             temp_name = fh.name
         webbrowser.open(f"file://{temp_name}")

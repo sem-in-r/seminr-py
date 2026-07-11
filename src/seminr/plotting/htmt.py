@@ -39,9 +39,7 @@ def dot_graph_htmt(
     thm.sm_node_width = width
     thm.sm_node_height = height
 
-    htmt_component = dot_component_htmt(
-        model, thm, htmt_threshold, omit_threshold_edges, use_ci
-    )
+    htmt_component = dot_component_htmt(model, thm, htmt_threshold, omit_threshold_edges, use_ci)
 
     return f"graph G {{\n\n{global_style}\n\n{htmt_component}\n}}"
 

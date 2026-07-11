@@ -76,10 +76,7 @@ class TestCfaDot:
         for i in range(len(latents) - 1):
             for j in range(i + 1, len(latents)):
                 value = _rounded(float(psi[i, j]))
-                edge = (
-                    f'"{latents[i]}" -> {{"{latents[j]}"}}'
-                    f"[label = < {value} >"
-                )
+                edge = f'"{latents[i]}" -> {{"{latents[j]}"}}[label = < {value} >'
                 assert edge in dot
         assert "constraint = false" in dot
         assert "style = dashed" in dot

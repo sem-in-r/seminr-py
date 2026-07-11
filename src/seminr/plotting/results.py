@@ -60,13 +60,11 @@ def plot_scores(seminr_model: Any, constructs: list[str] | None = None) -> Figur
         for j, col_construct in enumerate(constructs):
             ax = axes[i][j]
             if i == j:
-                ax.text(0.5, 0.5, row_construct, ha="center", va="center",
-                        transform=ax.transAxes)
+                ax.text(0.5, 0.5, row_construct, ha="center", va="center", transform=ax.transAxes)
                 ax.set_xticks([])
                 ax.set_yticks([])
             else:
-                ax.scatter(columns[col_construct], columns[row_construct],
-                           color=_POINT_GREY, s=12)
+                ax.scatter(columns[col_construct], columns[row_construct], color=_POINT_GREY, s=12)
                 if i < k - 1:
                     ax.set_xticklabels([])
                 if j > 0:
@@ -117,8 +115,13 @@ def plot_reliability_table(table: NamedMatrix) -> Figure:
 
     handles, labels = ax.get_legend_handles_labels()
     order = [labels.index("alpha"), labels.index("rhoA"), labels.index("rhoC")]
-    ax.legend([handles[i] for i in order], [labels[i] for i in order],
-              loc="lower center", ncols=3, frameon=False)
+    ax.legend(
+        [handles[i] for i in order],
+        [labels[i] for i in order],
+        loc="lower center",
+        ncols=3,
+        frameon=False,
+    )
     return fig
 
 
@@ -132,9 +135,15 @@ def slope_analysis(
     """Simple-slopes interaction plot, as ``slope_analysis`` (plot_results.R:185)."""
     mat = np.array(
         [
-            [-1, 1, -1], [-1, 0, 0], [-1, -1, 1],
-            [0, 0, -1], [0, 0, 0], [0, 0, 1],
-            [1, -1, -1], [1, 0, 0], [1, 1, 1],
+            [-1, 1, -1],
+            [-1, 0, 0],
+            [-1, -1, 1],
+            [0, 0, -1],
+            [0, 0, 0],
+            [0, 0, 1],
+            [1, -1, -1],
+            [1, 0, 0],
+            [1, 1, 1],
         ],
         dtype=float,
     )
@@ -150,12 +159,9 @@ def slope_analysis(
     xs = [-1, 0, 1]
     fig = _new_figure()
     ax = fig.subplots()
-    ax.plot(xs, res[[0, 3, 6]], linestyle="--", color="black",
-            label=f"{moderator} at -1SD")
-    ax.plot(xs, res[[1, 4, 7]], linestyle="-", color="black",
-            label=f"{moderator} at Mean")
-    ax.plot(xs, res[[2, 5, 8]], linestyle=":", color="black",
-            label=f"{moderator} at +1SD")
+    ax.plot(xs, res[[0, 3, 6]], linestyle="--", color="black", label=f"{moderator} at -1SD")
+    ax.plot(xs, res[[1, 4, 7]], linestyle="-", color="black", label=f"{moderator} at Mean")
+    ax.plot(xs, res[[2, 5, 8]], linestyle=":", color="black", label=f"{moderator} at +1SD")
     ax.set_xlabel(iv)
     ax.set_ylabel(dv)
     ax.set_xlim(-1, 1)
@@ -172,8 +178,7 @@ def plot_interaction(
 ) -> Figure:
     """Interaction plot for a moderated model, as ``plot_interaction`` (plot_results.R:132)."""
     iv, moderator = intxn.split("*", 1)
-    return slope_analysis(moderated_model, dv=dv, moderator=moderator, iv=iv,
-                          leg_place=legend)
+    return slope_analysis(moderated_model, dv=dv, moderator=moderator, iv=iv, leg_place=legend)
 
 
 def _nrd0_bandwidth(values: np.ndarray) -> float:

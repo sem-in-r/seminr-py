@@ -170,9 +170,7 @@ def dot_component_sm_parts(model: PlotModel, theme: SeminrTheme) -> str:
     )
 
 
-def extract_sm_nodes(
-    model: PlotModel, theme: SeminrTheme, structure_only: bool = False
-) -> str:
+def extract_sm_nodes(model: PlotModel, theme: SeminrTheme, structure_only: bool = False) -> str:
     """All construct nodes, plus HOC dimension nodes (plot_dot.R:875)."""
     sm_nodes: list[str] = list(model.constructs)
     for construct in model.constructs:
@@ -263,9 +261,7 @@ def extract_sm_edges(
 
         if smry is not None:
             row_index = f"{source}  ->  {target}"
-            boot_values = extract_bootstrapped_values(
-                smry.bootstrapped_paths, row_index, theme
-            )
+            boot_values = extract_bootstrapped_values(smry.bootstrapped_paths, row_index, theme)
 
             if theme.sm_edge_boot_show_t_value:
                 tvalue = f"t = {r_num(round(boot_values['tvalue'], theme.plot_rounding))}"
@@ -560,9 +556,7 @@ def extract_mm_edges(
             if theme.mm_edge_boot_show_p_stars:
                 stars = psignr(boot_values["p"], html=True)
             if theme.mm_edge_boot_show_ci:
-                civalue = (
-                    f"95% CI [{r_num(boot_values['lower'])}, {r_num(boot_values['upper'])}]"
-                )
+                civalue = f"95% CI [{r_num(boot_values['lower'])}, {r_num(boot_values['upper'])}]"
         else:
             tvalue = pvalue = stars = civalue = ""
 

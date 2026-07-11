@@ -111,9 +111,7 @@ class TestPlotReliability:
 
 class TestSlopeAnalysis:
     def test_three_lines_match_r_computation(self, moderated_model) -> None:
-        fig = slope_analysis(
-            moderated_model, "Satisfaction", "Expectation", "Image", "bottomright"
-        )
+        fig = slope_analysis(moderated_model, "Satisfaction", "Expectation", "Image", "bottomright")
         (ax,) = fig.axes
         coefs = np.array(
             [
@@ -124,9 +122,15 @@ class TestSlopeAnalysis:
         )
         mat = np.array(
             [
-                [-1, 1, -1], [-1, 0, 0], [-1, -1, 1],
-                [0, 0, -1], [0, 0, 0], [0, 0, 1],
-                [1, -1, -1], [1, 0, 0], [1, 1, 1],
+                [-1, 1, -1],
+                [-1, 0, 0],
+                [-1, -1, 1],
+                [0, 0, -1],
+                [0, 0, 0],
+                [0, 0, 1],
+                [1, -1, -1],
+                [1, 0, 0],
+                [1, 1, 1],
             ]
         )
         res = mat @ coefs
@@ -138,9 +142,7 @@ class TestSlopeAnalysis:
         assert ax.get_ylabel() == "Satisfaction"
 
     def test_plot_interaction_delegates(self, moderated_model) -> None:
-        fig = plot_interaction(
-            moderated_model, "Image*Expectation", "Satisfaction", "bottomright"
-        )
+        fig = plot_interaction(moderated_model, "Image*Expectation", "Satisfaction", "bottomright")
         (ax,) = fig.axes
         assert ax.get_xlabel() == "Image"
         assert len(ax.get_lines()) >= 3

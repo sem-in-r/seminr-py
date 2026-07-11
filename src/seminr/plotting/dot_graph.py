@@ -164,8 +164,7 @@ def _dot_graph_measurement(
         constructs=constructs,
         mm_variables=mm_variables,
         hoc=any(
-            isinstance(entry, ConstructSpec) and entry.type in ("HOCA", "HOCB")
-            for entry in model
+            isinstance(entry, ConstructSpec) and entry.type in ("HOCA", "HOCB") for entry in model
         ),
     )
 
@@ -184,9 +183,7 @@ def _dot_graph_structural(
     thm = copy.copy(seminr_theme_get() if theme is None else theme)
 
     sm_constructs = model.construct_names()
-    measurement_model: MeasurementModel = [
-        reflective(c, [f"{c}_dummy"]) for c in sm_constructs
-    ]
+    measurement_model: MeasurementModel = [reflective(c, [f"{c}_dummy"]) for c in sm_constructs]
     mm = MmMatrix.from_measurement_model(measurement_model)
     constructs = _unique([row.construct for row in mm.rows])
     mm_variables = _unique([row.measurement for row in mm.rows])
@@ -277,9 +274,7 @@ def _dot_graph_pls(
     return f"digraph G {{\n\n{global_style}\n\n{sm}\n{mm}\n}}"
 
 
-def _dot_graph_cbsem_family(
-    model: Any, title: str = "", theme: SeminrTheme | None = None
-) -> str:
+def _dot_graph_cbsem_family(model: Any, title: str = "", theme: SeminrTheme | None = None) -> str:
     """DOT for CFA/CBSEM models — a net-new design on the shared engine.
 
     R seminr delegates these plots to ``semPlot``, so there is no DOT to port;
@@ -332,11 +327,7 @@ def _dot_graph_cbsem_family(
         sm_matrix=sm_matrix,
         outer_weights=model.factor_loadings,
         outer_loadings=model.factor_loadings,
-        path_coef=(
-            model.path_coef
-            if not is_cfa
-            else _ones(model.constructs, model.constructs)
-        ),
+        path_coef=(model.path_coef if not is_cfa else _ones(model.constructs, model.constructs)),
         constructs=list(model.constructs),
         mm_variables=mm_variables,
         r_squared=r_squared,
@@ -365,8 +356,9 @@ def _dot_component_covariances(model: Any, theme: SeminrTheme) -> str:
     latents = model.estimation.par_table.latents
     observed = model.estimation.par_table.observed
 
-    def edge(a: str, b: str, raw: float, multiplier: float, offset: float,
-             pos_color: str, neg_color: str) -> str:
+    def edge(
+        a: str, b: str, raw: float, multiplier: float, offset: float, pos_color: str, neg_color: str
+    ) -> str:
         value = round(raw, theme.plot_rounding)
         penwidth = abs(value * multiplier) + offset
         color = neg_color if value < 0 else pos_color
@@ -386,9 +378,13 @@ def _dot_component_covariances(model: Any, theme: SeminrTheme) -> str:
             if raw == 0 or raw != raw:  # skip structural zeros and NaN
                 continue
             edges += edge(
-                latents[i], latents[j], raw,
-                theme.sm_edge_width_multiplier, theme.sm_edge_width_offset,
-                theme.sm_edge_positive_color, theme.sm_edge_negative_color,
+                latents[i],
+                latents[j],
+                raw,
+                theme.sm_edge_width_multiplier,
+                theme.sm_edge_width_offset,
+                theme.sm_edge_positive_color,
+                theme.sm_edge_negative_color,
             )
     for i in range(len(observed) - 1):
         for j in range(i + 1, len(observed)):
@@ -396,9 +392,13 @@ def _dot_component_covariances(model: Any, theme: SeminrTheme) -> str:
             if raw == 0 or raw != raw:
                 continue
             edges += edge(
-                observed[i], observed[j], raw,
-                theme.mm_edge_width_multiplier, theme.mm_edge_width_offset,
-                theme.mm_edge_positive_color, theme.mm_edge_negative_color,
+                observed[i],
+                observed[j],
+                raw,
+                theme.mm_edge_width_multiplier,
+                theme.mm_edge_width_offset,
+                theme.mm_edge_positive_color,
+                theme.mm_edge_negative_color,
             )
 
     return (

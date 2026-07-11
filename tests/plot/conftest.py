@@ -139,7 +139,5 @@ def hoc_model(mobi):
         ),
         composite("Satisfaction", multi_items("CUSA", range(1, 4))),
     )
-    sm = relationships(
-        paths(to="Satisfaction", from_=["Image", "Expectation", "Value", "Nick"])
-    )
+    sm = relationships(paths(to="Satisfaction", from_=["Image", "Expectation", "Value", "Nick"]))
     return estimate_pls(data=mobi, measurement_model=mm, structural_model=sm)

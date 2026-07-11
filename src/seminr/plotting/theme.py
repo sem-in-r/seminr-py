@@ -30,8 +30,7 @@ def node_exo_template_default() -> str:
 def edge_template_default() -> str:
     """Default template for labeling bootstrapped edges (theme.R:291)."""
     return (
-        "{variable} = {value}{stars}"
-        "<BR /><FONT POINT-SIZE='7'>{civalue} {tvalue} {pvalue} </FONT>"
+        "{variable} = {value}{stars}<BR /><FONT POINT-SIZE='7'>{civalue} {tvalue} {pvalue} </FONT>"
     )
 
 
