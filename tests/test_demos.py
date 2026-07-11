@@ -90,6 +90,21 @@ DEMOS: list[tuple[str, list[str]]] = [
             "Construct-level metrics",
         ],
     ),
+    (
+        "plot-ecsi.py",
+        [
+            "Plotting the ECSI model",
+            "DOT source",
+            "digraph G {",
+            "Saved estimated-model diagram",
+            "Saved bootstrapped plot",
+            "Saved HTMT plot",
+            "Saved CBSEM diagram",
+            "Statistical plots (matplotlib)",
+            "Saved slope analysis",
+            "Saved predictive-error density",
+        ],
+    ),
 ]
 
 

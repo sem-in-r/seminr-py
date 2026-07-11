@@ -39,6 +39,9 @@ dynamic = ["version"]
 
 [project.optional-dependencies]
 pandas = ["pandas>=2.0"]
+# Plotting: pygraphviz wheels bundle Graphviz (no system install needed);
+# matplotlib serves the non-DOT statistical plots.
+plot = ["pygraphviz>=2.0", "matplotlib>=3.8"]
 
 [project.urls]
 Homepage = "https://github.com/sem-in-r/seminr-py"
@@ -52,6 +55,16 @@ dev = [
     "mypy>=1.11",
     "pandas>=2.0",
     "pytest-cov>=7.1.0",
+    "pygraphviz>=2.0",
+    "matplotlib>=3.8",
+]
+# Tooling to author/execute the notebooks under notebooks/ (opt-in):
+#   uv sync --group notebooks && uv run jupyter nbconvert --to notebook \
+#     --execute --inplace notebooks/getting-started.ipynb
+notebooks = [
+    "nbformat>=5",
+    "nbconvert>=7",
+    "ipykernel>=6",
 ]
 
 [tool.hatch.version]
@@ -84,5 +97,5 @@ strict = true
 files = ["src"]
 
 [[tool.mypy.overrides]]
-module = ["scipy.*"]
+module = ["scipy.*", "pygraphviz.*"]
 ignore_missing_imports = true

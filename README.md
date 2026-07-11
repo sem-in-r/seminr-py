@@ -43,8 +43,14 @@ tiered tolerances for CBSEM):
   gradient, ~21 fit measures, Huber-White robust SEs, Yuan-Bentler-Mplus scaled
   test, and ten Berge factor scores.
 
+- **Plotting** — `plot(model)` path diagrams (Graphviz DOT, string-identical
+  to seminr's) for specified/estimated/bootstrapped PLS models, net-new
+  CBSEM/CFA diagrams, `plot_htmt`, themes, `save_plot`, and the matplotlib
+  statistical plots (`plot_scores`, `plot_reliability_table`,
+  `plot_interaction` / `slope_analysis`, `plot_predict_error`).
+
 Bootstrap, PLSpredict, and MGA accept an opt-in `cores=` argument for
-multiprocess parallelism. Out of scope: the plotting/presentation layer. See
+multiprocess parallelism. See
 [`.claude/plans/PLAN.port-seminr.md`](.claude/plans/PLAN.port-seminr.md) for the
 full slice-by-slice history and [`.claude/FUTURE.md`](.claude/FUTURE.md) for
 deferred items.
@@ -86,6 +92,49 @@ t_value = image_path / boot_sd
 
 Result matrices are `NamedMatrix` values: index them by row/column name with
 `.get(row, col)`, or reach the underlying float64 array via `.values`.
+
+## Plotting
+
+Install the plotting extra for batteries-included rendering (pygraphviz wheels
+bundle Graphviz; matplotlib powers the statistical plots):
+
+```sh
+pip install "seminr[plot]"
+```
+
+```python
+from seminr import plot, plot_htmt, save_plot, seminr_theme_dark
+
+p = plot(model)             # a SeminrPlot: displays inline in Jupyter
+p.dot                       # the raw Graphviz DOT source (no renderer needed)
+p.save("model.png")         # or .svg / .pdf / .dot / ...
+save_plot("model.pdf")      # saves the last plot, as in R
+
+plot(boot, alpha=0.05)                    # bootstrapped: stars + CIs on edges
+plot(measurement_model)                   # specification-only preview
+plot(model, theme=seminr_theme_dark())    # themed (default/academic/smart/dark)
+plot_htmt(boot)                           # HTMT discriminant-validity network
+```
+
+The generated DOT is string-identical to R seminr's `dot_graph()` (verified
+against R-generated fixtures), so diagrams render exactly like seminr's.
+CBSEM/CFA diagrams are a net-new design on the same engine (R delegates those
+to semPlot): standardized loadings/paths plus dashed covariance arcs. Without a
+renderer, `plot()` still works — the `.dot` source is always available.
+
+The matplotlib set mirrors seminr's base-R statistical plots and returns
+`matplotlib` figures: `plot_scores(model)`, `plot_reliability_table(...)`,
+`plot_interaction(model, "Image*Expectation", "Satisfaction")` /
+`slope_analysis(...)`, and `plot_predict_error(summarize(prediction), "CUSA1")`.
+
+## Examples
+
+- **[`notebooks/getting-started.ipynb`](notebooks/getting-started.ipynb)** — a
+  rendered walkthrough of the full PLS workflow on the ECSI `mobi` dataset
+  (specify → estimate → inspect → plot, plus bootstrapping and HTMT). It renders
+  inline on GitHub, so you can read it without running anything. **Start here.**
+- **[`demos/`](demos)** — runnable scripts for each model family (PLS, PLSc,
+  higher-order, interactions, MGA, PLSpredict, CBSEM/CFA, and plotting).
 
 ## Attribution
 
