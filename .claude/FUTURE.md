@@ -21,10 +21,10 @@ These are seminr-exported (or seminr-internal) behaviors intentionally NOT porte
 
 ## Deferred deliverables
 
-- **`corp_rep_data` / `corp_rep_data2` / `influencer_data` datasets** — not bundled (Slice 20 / Q14). Only `mobi` ships in the package (`seminr.datasets.load_mobi`), since no ported demo needs the others. Add them the same way (CSV under `src/seminr/datasets/` + a loader) if a future demo or user workflow calls for them.
+- **`corp_rep_data2` / `influencer_data` datasets** — not bundled (Slice 20 / Q14). `mobi` and, since 2026-07-11, `corp_rep_data` ship in the package (`seminr.datasets.load_mobi` / `load_corp_rep` — the latter added for the seminrExtras-py port, its plan Slice 1.3). Add the rest the same way (CSV under `src/seminr/datasets/` + a loader) if a future demo or user workflow calls for them — the seminrExtras-py primer-chapter demos (its plan Q6) are the likely trigger.
 - **ECSI Jupyter notebook** — deferred (Slice 20.3, decide-with-user). Not added to avoid a notebook/nbconvert dependency in the test path; the 8 runnable demo scripts cover the same workflows.
 
 ## Open questions (tracked in the plan)
 
-- ~~Q14: bundle `corp_rep_data`/`influencer_data` CSVs~~ — **Resolved (Slice 20):** only `mobi` bundled; others deferred (see above).
+- ~~Q14: bundle `corp_rep_data`/`influencer_data` CSVs~~ — **Resolved (Slice 20):** only `mobi` bundled; others deferred (see above). **Amended 2026-07-11:** `corp_rep_data` now bundled for the seminrExtras-py port; `corp_rep_data2`/`influencer_data` still deferred.
 - Q15: PyPI release timing (after Phase 1 vs after Phase 4) — **pending user decision** (Slice 21 held for explicit go).
