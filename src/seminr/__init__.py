@@ -162,7 +162,7 @@ from seminr.specify.specify_model import (
 # bootstrap (total_effects) and estimate -- both fully loaded by this point.
 from seminr.summarize import summarize
 
-__version__ = "0.1.0"
+__version__ = "0.2.0"
 
 # The public Phase-1 surface. Grouped, commented import blocks above document
 # each cluster (estimated-model records, estimation/bootstrap, the measurement-,

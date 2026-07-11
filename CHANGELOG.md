@@ -6,6 +6,12 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-07-11
+
+The plotting layer: Graphviz-DOT path diagrams (string-identical to seminr's),
+the theme system, HTMT and CBSEM/CFA diagrams, the matplotlib statistical plots,
+and a rendered getting-started notebook.
+
 ### Added
 
 - **Plotting layer** (port of seminr's `plot_dot.R` / `theme*.R` /
