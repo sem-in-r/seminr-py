@@ -15,6 +15,10 @@ Full non-plotting seminr surface: specification DSL (constructs, composite/refle
 - `../seminr/R/` — authoritative R source for behavior (pin: seminr 2.5.0.9000 @ b9410fe). Key files: `estimate_simplePLS.R`, `estimate_pls.R`, `estimate_bootstrap.R`, `specify_constructs.R`, `specify_interactions.R`, `feature_higher_order.R`, `feature_plspredict.R`; for CBSEM: `estimate_cbsem.R`, `lavaan_syntax.R`, `compute_ten_berge.R`.
 - `../seminr-ts/src/` — completed TypeScript port; the architecture and algorithm template for this port. Its plans in `../seminr-ts/.claude/plans/` carry the full algorithm digests (required reading per phase — see this repo's plan).
 
+## Downstream dependents
+
+- `../seminrExtras-py/` — Python port of seminrExtras (CVPAT, PCM, IPMA, NCA, …), built on this package as its estimation engine. It consumes the public API and bundled datasets (e.g. `load_corp_rep`), so weigh its needs when changing public surface, and re-release (patch bump) when it needs a newly bundled dataset or fix.
+
 Numerical parity with seminr on the bundled `mobi` dataset is the acceptance bar — golden fixtures (copied from seminr-ts, R-generated) live in `tests/fixtures/`; tolerances are tiered per the plan.
 
 ## Development
