@@ -6,6 +6,16 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.2.1] - 2026-07-12
+
+### Added
+
+- **`corp_rep_data` dataset**: the corporate-reputation dataset (344×41,
+  exported verbatim from R seminr 2.5.0.9000) now ships in the package,
+  loadable via `seminr.datasets.load_corp_rep()` — the same way `mobi` is
+  bundled. Added for the downstream **seminrExtras-py** port, which needs it
+  for its corp_rep-family parity fixtures.
+
 ## [0.2.0] - 2026-07-11
 
 The plotting layer: Graphviz-DOT path diagrams (string-identical to seminr's),
